@@ -65,6 +65,7 @@ Table of Contents
 #### Developer Tooling
 - [SPL Token UI](https://spl-token-ui.com) for general token management on all clusters
 - [Sollet.io](https://sollet.io) allows you to request airdops and mint test tokens where allowed
+- [MadeOnSol](https://madeonsol.com) Solana ecosystem platform with KOL wallet tracking (950+ wallets), Pump.fun deployer intelligence, all-DEX trade streaming, and developer API with 6 SDKs
 
 #### Libraries & Frameworks
 - [Anchor](https://github.com/project-serum/anchor)
